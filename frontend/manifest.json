@@ -2,7 +2,7 @@
   "name": "Virtual Closet",
   "short_name": "Closet",
   "description": "Your AI-powered personal wardrobe assistant",
-  "start_url": "/frontend/index.html",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#faf5ff",
   "theme_color": "#c084fc",
